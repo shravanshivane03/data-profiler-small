@@ -1,6 +1,6 @@
 def header(text="", length=100):
     if text == "":
-        print("#"*100)
+        print("#" * length)
     else:
         remaining = length - len(text) - 2
         left = remaining // 2
@@ -9,4 +9,4 @@ def header(text="", length=100):
         print("#" * left, text, "#" * right)
 
 def linebreaker():
-    print("-"*100)
+    print("-" * 100)

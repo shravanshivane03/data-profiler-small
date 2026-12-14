@@ -10,7 +10,7 @@ def DataProfiler(df):
     print('Total Number Of Rows And Columns', df.shape)
     linebreaker()
     
-    print('Coulmns in Dataset')
+    print('Columns in Dataset')
     print(df.columns.to_list())
     linebreaker()
     
@@ -30,7 +30,7 @@ def DataProfiler(df):
         'Column': df.columns,
         'Total Rows' : len(df),
         'Total Missing Rows' : df.isna().sum().values,
-        'Difference': len(df) -  df.isna().sum().values,
+        'Non-Missing Rows': len(df) -  df.isna().sum().values,
         'Missing %': np.round(df.isna().sum().values * 100 / len(df), 2).astype(str) + '%',
         "Unique Values" : df.nunique()
     })
@@ -40,7 +40,7 @@ def DataProfiler(df):
     print("Total Number of Duplicated Rows : ", int(df.duplicated().sum()) )
     linebreaker()
     
-    Numeric_cols = df.select_dtypes(include=["int","float"]).columns.to_list()
+    Numeric_cols = df.select_dtypes(include=["number"]).columns.to_list()
     if len(Numeric_cols) > 0:   
         print("Numeric Columns :", Numeric_cols)
         print("Stats about Numeric Columns")

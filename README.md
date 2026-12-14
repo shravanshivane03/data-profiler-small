@@ -39,8 +39,8 @@ my_project/
 Requires Python 3 and pandas 2.0 or later.
 
 ```bash
-git clone <your-repository-url>
-cd <repository-folder>
+git clone https://github.com/shravanshivane03/data-profiler-small.git
+cd data-profiler-small
 pip install -r requirements.txt
 ```
 
