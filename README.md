@@ -22,7 +22,7 @@ Data Profiler solves this. Read a file, call one function, and get a structured 
 ## Project Structure
 
 ```
-my_project/
+data-profiler-small/
 ├── data/                  # your datasets
 ├── utils/
 │   ├── __init__.py
