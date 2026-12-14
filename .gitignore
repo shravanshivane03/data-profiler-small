@@ -1,0 +1,9 @@
+# Datasets (keep private data off GitHub)
+data/
+
+# Python and Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
